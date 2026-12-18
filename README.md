@@ -3,7 +3,7 @@
 Software engineer in Indonesia building production web products with
 TypeScript and Go. I work daily with AI coding assistants and care about
 the parts that make AI-written code trustworthy: clear specs, unit tests,
-code review, and honest reporting of what is verified.
+code review, and verified results.
 
 ## What I build
 
