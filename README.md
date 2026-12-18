@@ -11,6 +11,10 @@ code review, and honest reporting of what is verified.
   Postgres/SQLite/D1 data layers, deployed on Cloudflare.
 - **AI-assisted development workflows**: terminal coding agents, layered
   model review (author, auditor, blind solver), and cost-aware automation.
+- **Saku Soal** ([sakusoal.com](https://sakusoal.com)): a live CPNS SKD
+  tryout and guided learning product for TWK, TIU, and TKP, built with
+  Next.js and Cloudflare, with a large validated question bank and
+  structured study programs.
 - **Developer and education tools**: including
   [snbt-helper](https://github.com/nafnaufal/snbt-helper), a local-first
   browser tool that checks and fixes SNBT passport photos against a
