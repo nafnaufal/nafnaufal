@@ -7,11 +7,11 @@ code review, and honest reporting of what is verified.
 
 ## What I build
 
-- **Production web apps** — Next.js/TypeScript front ends, Go services,
+- **Production web apps**: Next.js/TypeScript front ends, Go services,
   Postgres/SQLite/D1 data layers, deployed on Cloudflare.
-- **AI-assisted development workflows** — terminal coding agents, layered
+- **AI-assisted development workflows**: terminal coding agents, layered
   model review (author, auditor, blind solver), and cost-aware automation.
-- **Developer and education tools** — including
+- **Developer and education tools**: including
   [snbt-helper](https://github.com/nafnaufal/snbt-helper), a local-first
   browser tool that checks and fixes SNBT passport photos against a
   configurable preset, with unit-tested core logic and a
